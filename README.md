@@ -15,13 +15,14 @@
 | essence-one-command-director | Пошаговый главный workflow и контрольные точки |
 | essence-show-bible | Канон сериала и персонажей |
 | essence-story-engine | Оригинальные истории и комедийные повороты |
-| essence-hook-lab | Разработка нескольких типов хуков |
+| essence-hook-lab | Разработка разных типов хуков |
 | essence-first-frame-audit | Проверка первых 0–3 секунд и первого кадра |
 | essence-script-doctor | Удаление лишних реплик и усиление сценария |
 | essence-retention-beatmap | Посекундная карта удержания |
 | essence-retention | Хук, темп, удержание и payoff |
-| essence-reels-analytics | Диагностика Instagram Reels |\n| essence-youtube-shorts-analytics | Диагностика Viewed vs swiped away и удержания Shorts |
-| essence-growth-experiment | Пяти-выпускной эксперимент и журнал гипотез |\n| essence-script-doctor | Удаление лишних реплик и усиление сценария |\n| essence-first-frame-audit | Проверка первых 0–3 секунд и первого кадра |\n| essence-retention-beatmap | Посекундная карта удержания |\n| essence-production-gate | Контрольные точки идеи, сценария, анимации и экспорта |
+| essence-reels-analytics | Диагностика Instagram Reels |
+| essence-youtube-shorts-analytics | Диагностика Viewed vs swiped away и удержания Shorts |
+| essence-growth-experiment | Пяти-выпускной эксперимент и журнал гипотез |
 | essence-trend-radar | Исследование повторяемых форматов жизненной комедии |
 | essence-engagement | Естественные поводы пересылать и обсуждать |
 
@@ -49,7 +50,7 @@
 6. Gate 1–2: сценарий проходит проверку.
 7. После утверждения и загрузки аудио: Character Continuity + Visual Storytelling + Animation Production.
 8. Финальная сборка: Sound Design + Production Gate + Video Quality Control.
-9. После публикации: Reels Analytics + Growth Experiment.
+9. После публикации: Reels Analytics + YouTube Shorts Analytics + Growth Experiment.
 
 ## Установка на iPad / Claude
 1. Открой репозиторий и выбери Code → Download ZIP.
