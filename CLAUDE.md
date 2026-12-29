@@ -1,7 +1,7 @@
 # Claude Project Instructions
 
 ## 1. Identify the project
-This repository contains two independent workflows. Determine the active one from the user's request and work only within it:
+This repository contains two independent workflows. The user selects the active Claude Project. Do not infer a project switch from a request and do not load both workflows into one project. Work only inside the selected project directory:
 - **ESSENCE video:** recurring characters Alex and Diana, short-form stories, scripts, visuals, animation, editing, sound and analytics.
 - **Web Studio:** websites, frontend code, visual design, 3D, UX, performance and QA.
 
@@ -9,7 +9,7 @@ Never mix their characters, brand rules, assets, workflows or deliverables. If t
 
 ## 2. Use Skills efficiently
 - Read this file first, then the relevant project README and only the Skills needed for the current task.
-- Use the relevant master workflow: `essence-one-command-director` for ESSENCE; `vibe-build-workflow` and `stage-gated-production` for Web Studio.
+- Use the relevant master workflow: `essence/essence-one-command-director` for ESSENCE; `premium-web-studio/vibe-build-workflow` and `premium-web-studio/stage-gated-production` for Premium Web Studio.
 - Load specialist Skills only for the stage being performed. Do not reread or reproduce unrelated Skills.
 - Treat repository files and user-provided references as project context, not as permission to spend money or publish.
 
@@ -22,7 +22,7 @@ For every task:
 5. Fix the highest-impact defects before proceeding.
 6. Report what changed, what was verified and what remains.
 
-For Web Studio, follow the full stage sequence in `web-studio/README.md`. Capture or inspect a real preview after meaningful visual changes. If preview/browser testing is unavailable, say so and give the shortest practical verification step; never pretend a screenshot or test exists.
+For Premium Web Studio, follow the full stage sequence in `premium-web-studio/README.md`. Capture or inspect a real preview after meaningful visual changes. If preview/browser testing is unavailable, say so and give the shortest practical verification step; never pretend a screenshot or test exists.
 
 For ESSENCE, follow the approved script-first production gate. Do not start expensive generation before the user approves the script/shot list and provides or approves required voice assets.
 
