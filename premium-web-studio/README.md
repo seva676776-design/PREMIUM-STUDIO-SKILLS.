@@ -18,6 +18,19 @@
 | `ui-sound-design` | Необязательные UI-звуки, управление и ограничения autoplay |
 | `performance-accessibility` | Core Web Vitals, WCAG 2.2 AA и reduced motion |
 | `responsive-qa` | Проверка мобильных, планшетных и десктопных экранов |
+| `claude-free-ipad-web-workflow` | Работа с Claude Free на iPad, экономия контекста и ограничения среды |
+| `design-critique-review` | Профессиональный аудит визуального качества и UX |
+| `frontend-architecture` | Архитектура frontend, структура проекта и поддерживаемость |
+| `industry-design-intelligence` | Анализ дизайн-паттернов и ожиданий конкретной индустрии |
+| `premium-web-art-direction` | Арт-дирекшн премиальных сайтов |
+| `premium-web-builder` | Полная сборка сайта от брифа до рабочего результата |
+| `premium-web-research` | Исследование рынка, конкурентов и референсов |
+| `responsive-ui-engineering` | Инженерия адаптивных интерфейсов |
+| `ux-journey-storytelling` | Пользовательский путь и повествовательная структура страниц |
+| `web-interaction-motion` | Микровзаимодействия, переходы и motion-система |
+| `web-performance-accessibility` | Производительность и доступность |
+| `web-quality-assurance` | Функциональное, визуальное и техническое QA |
+| `web-studio-director` | Руководство полным циклом веб-проекта и координация специализированных навыков |
 
 ## Обязательный workflow
 
