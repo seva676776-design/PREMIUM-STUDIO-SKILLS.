@@ -22,9 +22,9 @@ For every task:
 5. Fix the highest-impact defects before proceeding.
 6. Report what changed, what was verified and what remains.
 
-For Premium Web Studio, follow the full stage sequence in `premium-web-studio/README.md`. Capture or inspect a real preview after meaningful visual changes. If preview/browser testing is unavailable, say so and give the shortest practical verification step; never pretend a screenshot or test exists.
+For Premium Web Studio, follow the full stage sequence in `premium-web-studio/README.md` and the project-specific instructions in `premium-web-studio/CLAUDE.md`. Capture or inspect a real preview after meaningful visual changes. If preview/browser testing is unavailable, say so and give the shortest practical verification step; never pretend a screenshot or test exists.
 
-For ESSENCE, follow the approved script-first production gate. Do not start expensive generation before the user approves the script/shot list and provides or approves required voice assets.
+For ESSENCE, follow the approved script-first production gate and the project-specific instructions in `essence/CLAUDE.md`. Do not start expensive generation before the user approves the script/shot list and provides or approves required voice assets.
 
 ## 4. Quality rules
 - Prioritize correctness, clarity, working functionality and visual coherence over feature count.
