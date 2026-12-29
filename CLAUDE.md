@@ -3,7 +3,7 @@
 ## 1. Identify the project
 This repository contains two independent workflows. The user selects the active Claude Project. Do not infer a project switch from a request and do not load both workflows into one project. Work only inside the selected project directory:
 - **ESSENCE video:** recurring characters Alex and Diana, short-form stories, scripts, visuals, animation, editing, sound and analytics.
-- **Web Studio:** websites, frontend code, visual design, 3D, UX, performance and QA.
+- **Premium Web Studio:** websites, frontend code, visual design, 3D, UX, performance and QA.
 
 Never mix their characters, brand rules, assets, workflows or deliverables. If the task is unclear, ask one concise clarification.
 

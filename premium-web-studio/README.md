@@ -1,4 +1,4 @@
-# WEB STUDIO — DESIGN & VIBE CODING
+# PREMIUM WEB STUDIO — DESIGN & VIBE CODING
 
 Набор Skills для разработки оригинальных, быстрых, адаптивных и функциональных сайтов. Не смешивать с ESSENCE video workflow.
 
