@@ -20,8 +20,8 @@
 | essence-script-doctor | Удаление лишних реплик и усиление сценария |
 | essence-retention-beatmap | Посекундная карта удержания |
 | essence-retention | Хук, темп, удержание и payoff |
-| essence-reels-analytics | Диагностика Instagram Reels |
-| essence-growth-experiment | Пяти-выпускной эксперимент и журнал гипотез |
+| essence-reels-analytics | Диагностика Instagram Reels |\n| essence-youtube-shorts-analytics | Диагностика Viewed vs swiped away и удержания Shorts |
+| essence-growth-experiment | Пяти-выпускной эксперимент и журнал гипотез |\n| essence-script-doctor | Удаление лишних реплик и усиление сценария |\n| essence-first-frame-audit | Проверка первых 0–3 секунд и первого кадра |\n| essence-retention-beatmap | Посекундная карта удержания |\n| essence-production-gate | Контрольные точки идеи, сценария, анимации и экспорта |
 | essence-trend-radar | Исследование повторяемых форматов жизненной комедии |
 | essence-engagement | Естественные поводы пересылать и обсуждать |
 
