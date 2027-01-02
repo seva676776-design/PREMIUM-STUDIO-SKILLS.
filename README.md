@@ -31,7 +31,9 @@
 - `essence-visual-direction`, `essence-visual-storytelling`, `essence-visual-quality` — визуальный язык и качество кадра.
 - `essence-character-continuity` — постоянство персонажей.
 - `essence-font-typography`, `essence-caption-motion` — шрифты и титры.
-- `essence-edit-craft`, `essence-sound-library`, `sound-design` — монтаж и звук.
+- `essence-edit-craft`, `essence-sound-library`, `sound-design` — монтаж и звуковой дизайн.
+- `essence-voice-director` — подбор голосов, характеры Алекса и Дианы, реестр голосов.
+- `essence-tts-alternatives` — поиск и проверка альтернатив ElevenLabs, бесплатных лимитов и экспорта аудио на iPad.
 - `essence-animation-production`, `essence-production-gate`, `video-quality-control`, `social-video-production` — производство, QC и экспорт.
 - `lean-context`, `claude-free-ipad-workflow` — экономия контекста и работа на iPad.
 
