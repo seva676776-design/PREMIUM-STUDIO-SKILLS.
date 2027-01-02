@@ -7,6 +7,8 @@ This directory is exclusively for ESSENCE and short-form video production: stori
 - Read the repository root `CLAUDE.md` for shared quality, approval and communication rules.
 - Read only the relevant Skills inside `essence/`.
 - Use `essence/essence-one-command-director/SKILL.md` as the coordinating workflow when a full production cycle is requested.
+- For voice selection and consistent character voices, load `essence/essence-voice-director/SKILL.md`.
+- When replacing ElevenLabs or checking other TTS providers, also load `essence/essence-tts-alternatives/SKILL.md`.
 - Never load or apply anything from `premium-web-studio/`.
 
 ## Project boundary
